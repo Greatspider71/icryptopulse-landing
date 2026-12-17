@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-16T00:05:25+00:00",
+ "generated_utc": "2026-12-17T00:05:22+00:00",
  "notice": "Research only. A simulated (paper) test of a fixed rule on live exchange prices. No orders are placed and no money is involved. Not a strategy recommendation, not financial advice. Do not use for trading.",
  "pipeline": {
   "hypotheses": 29,
@@ -50,7 +50,8 @@
    "2026-12-13",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "reset_return": [
    -0.002009,
@@ -84,7 +85,8 @@
    -0.129968,
    -0.123252,
    -0.157749,
-   -0.170513
+   -0.170513,
+   -0.174479
   ],
   "held_return": [
    -0.002009,
@@ -118,7 +120,8 @@
    -0.129968,
    -0.123252,
    -0.157749,
-   -0.170513
+   -0.170513,
+   -0.174479
   ],
   "difference_pp": [
    0.0,
@@ -152,19 +155,20 @@
    0.0,
    0.0,
    0.0,
+   0.0,
    0.0
   ],
-  "day": 32,
-  "progress": 0.08767123287671233,
-  "cycles_done": 32,
+  "day": 33,
+  "progress": 0.09041095890410959,
+  "cycles_done": 33,
   "cycles_missed": 0,
   "coverage": 1.0,
-  "reset_now": -0.170513,
-  "held_now": -0.170513,
+  "reset_now": -0.174479,
+  "held_now": -0.174479,
   "difference_now_pp": 0.0,
   "fee_bps_of_volume": 19.96007984031891,
   "slippage_bps_median_btc": 0.008,
-  "slippage_bps_median_eth": 0.079,
+  "slippage_bps_median_eth": 0.089,
   "resets_done": 0,
   "next_reset": "2027-01-01",
   "status": "running",
