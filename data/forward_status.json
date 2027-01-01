@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T00:05:24+00:00",
+ "generated_utc": "2027-01-01T00:05:22+00:00",
  "notice": "Research only. A simulated (paper) test of a fixed rule on live exchange prices. No orders are placed and no money is involved. Not a strategy recommendation, not financial advice. Do not use for trading.",
  "pipeline": {
   "hypotheses": 29,
@@ -65,7 +65,8 @@
    "2026-12-28",
    "2026-12-29",
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "reset_return": [
    -0.002009,
@@ -114,7 +115,8 @@
    -0.042034,
    -0.042217,
    -0.060349,
-   -0.024648
+   -0.024648,
+   -0.031189
   ],
   "held_return": [
    -0.002009,
@@ -163,7 +165,8 @@
    -0.042034,
    -0.042217,
    -0.060349,
-   -0.024648
+   -0.024648,
+   -0.031131
   ],
   "difference_pp": [
    0.0,
@@ -212,21 +215,22 @@
    0.0,
    0.0,
    0.0,
-   0.0
+   0.0,
+   -0.0058
   ],
-  "day": 47,
-  "progress": 0.12876712328767123,
-  "cycles_done": 47,
+  "day": 48,
+  "progress": 0.13150684931506848,
+  "cycles_done": 48,
   "cycles_missed": 0,
   "coverage": 1.0,
-  "reset_now": -0.024648,
-  "held_now": -0.024648,
-  "difference_now_pp": 0.0,
-  "fee_bps_of_volume": 19.96007984031891,
+  "reset_now": -0.031189,
+  "held_now": -0.031131,
+  "difference_now_pp": -0.0058,
+  "fee_bps_of_volume": 19.960639819973565,
   "slippage_bps_median_btc": 0.01,
-  "slippage_bps_median_eth": 0.066,
-  "resets_done": 0,
-  "next_reset": "2027-01-01",
+  "slippage_bps_median_eth": 0.051,
+  "resets_done": 1,
+  "next_reset": "2027-02-01",
   "status": "running",
   "evaluation": {
    "ready": false,
